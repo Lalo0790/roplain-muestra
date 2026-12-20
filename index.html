@@ -52,7 +52,7 @@
     a { color: var(--navy); }
     button, input, select { font: inherit; }
     h1,h2,h3,h4 { font-family: "Barlow Condensed", "Arial Narrow", sans-serif; letter-spacing: .01em; line-height: 1.05; margin: 0 0 .4em; color: var(--navy); }
-    h1 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); font-weight: 700; }
+    h1 { font-size: clamp(2.15rem, 4.3vw, 3.55rem); font-weight: 700; line-height: 1.02; text-wrap: balance; }
     h2 { font-size: clamp(1.8rem, 3.4vw, 2.8rem); font-weight: 700; }
     h3 { font-size: 1.35rem; font-weight: 600; }
     p { margin: 0 0 1em; }
@@ -167,7 +167,8 @@
     .card-img {
       background: #fff; aspect-ratio: 4/3; display: grid; place-items: center; padding: .8rem;
     }
-    .card-img img { max-height: 100%; width: auto; max-width: 100%; object-fit: contain; }
+    .card-img { position: relative; }
+    .card-img img { position: absolute; inset: .8rem; width: calc(100% - 1.6rem); height: calc(100% - 1.6rem); object-fit: contain; }
     .card-body { padding: .85rem 1rem 1.1rem; border-top: 1px solid var(--line); }
     .card-type { font-size: .72rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-2); }
     .card-body h3 { font-size: 1.35rem; margin: .15rem 0 .25rem; }
@@ -261,6 +262,8 @@
     .factory .factory-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 2rem; align-items: center; }
     .factory figure { margin: 0; }
     .factory img { width: 100%; border-radius: 8px; box-shadow: var(--shadow); }
+    .ship-note { display: inline-flex; align-items: baseline; gap: .55rem; margin: -.1rem 0 1.1rem; padding: .55rem .95rem; border: 1.5px solid var(--navy); border-left-width: 5px; border-radius: 4px; background: var(--white); color: var(--navy); font-family: "Barlow Condensed", "Arial Narrow", sans-serif; font-size: 1.35rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+    .ship-note span { color: var(--accent-2); }
     .factory figcaption { font-size: .88rem; color: var(--muted); margin-top: .55rem; }
     @media (max-width: 900px) { .factory .factory-grid { grid-template-columns: 1fr; } }
 
@@ -345,7 +348,7 @@
         <a href="#comparar">Comparar</a>
         <a href="#garantia">Garantía</a>
         <a href="#contacto">Contacto</a>
-        <a class="btn btn-wa" href="https://wa.me/525521128404?text=Hola%2C%20quiero%20cotizar%20productos%20ROPLAIN." target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+        <a class="btn btn-wa" href="https://wa.me/525575295902?text=Hola%2C%20quiero%20cotizar%20productos%20ROPLAIN." target="_blank" rel="noopener">Cotizar por WhatsApp</a>
       </nav>
     </div>
   </header>
@@ -355,11 +358,11 @@
       <div class="wrap hero-grid">
         <div>
           <p class="eyebrow">Fábrica de rotomoldeo · Iztapalapa, CDMX</p>
-          <h1>Tinacos y cisternas hechos para el agua de todos los días.</h1>
-          <p class="lead">ROPLAIN fabrica tinacos y cisternas de polietileno, de 550 a 12,000 litros, en acabado natural, bicapa o tricapa. La tecnología de sus materiales, en palabras del catálogo, inhibe la reproducción de bacterias y ofrece cero fugas.</p>
+          <h1>Tinacos, cisternas, tanques para la industria, biodigestores, macetas y productos varios en polietileno.</h1>
+          <p class="lead">ROPLAIN fabrica tinacos y cisternas de polietileno, de 550 a 12,000 litros, en acabado natural, bicapa o tricapa. La tecnología de sus materiales inhibe la reproducción de bacterias y ofrece cero fugas.</p>
           <div class="hero-actions">
             <a class="btn btn-navy" href="#catalogo">Ver el catálogo</a>
-            <a class="btn btn-wa" href="https://wa.me/525521128404?text=Hola%2C%20quiero%20cotizar%20productos%20ROPLAIN." target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+            <a class="btn btn-wa" href="https://wa.me/525575295902?text=Hola%2C%20quiero%20cotizar%20productos%20ROPLAIN." target="_blank" rel="noopener">Cotizar por WhatsApp</a>
           </div>
           <div class="trust">
             <span class="pill">Garantía de 10 años</span>
@@ -378,8 +381,8 @@
     <section id="catalogo">
       <div class="wrap">
         <p class="sec-kicker">Catálogo</p>
-        <h2>Catorce modelos, una misma fábrica.</h2>
-        <p class="sec-lead">Filtra por tipo o por capacidad y abre la ficha de cada modelo. Medidas, pesos, colores y fotos tomados del catálogo de la planta.</p>
+        <h2>Veintitrés modelos, una misma fábrica.</h2>
+        <p class="sec-lead">Busca y encuentra el modelo que mejor se adapte a tus necesidades.</p>
 
         <div class="filters">
           <div class="filter-group">
@@ -504,9 +507,10 @@
         </figure>
         <div>
           <p class="sec-kicker">En la planta</p>
-          <h2>De Iztapalapa para toda la República</h2>
+          <h2>De Iztapalapa para Ciudad de México y zonas cercanas.</h2>
+          <p class="ship-note"><span>Importante:</span> Cotizar envío</p>
           <p class="sec-lead">Así salen las cisternas grandes de la fábrica, en Calle Emilio Campa, Col. Santa Martha Acatitla Norte. Si quieres ver un modelo o armar un pedido de mayoreo, te esperamos en horario de planta o te cotizamos por WhatsApp.</p>
-          <a class="btn btn-navy" href="https://wa.me/525521128404?text=Hola%2C%20quiero%20cotizar%20productos%20ROPLAIN." target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+          <a class="btn btn-navy" href="https://wa.me/525575295902?text=Hola%2C%20quiero%20cotizar%20productos%20ROPLAIN." target="_blank" rel="noopener">Cotizar por WhatsApp</a>
         </div>
       </div>
     </section>
@@ -518,14 +522,14 @@
           <h2>Garantía de 10 años</h2>
           <p class="warranty-mark">10 <small>años de garantía</small></p>
           <p>El catálogo lo dice con estas palabras: «Todos nuestros productos han sido probados y evaluados en su resistencia y durabilidad, por eso le ofrecemos una garantía de 10 años».</p>
-          <p>Aplica a problemas de fabricación, sujeta a evaluación, y únicamente al tinaco: no cubre los accesorios. En las fichas del tinaco horizontal de 1,100 litros y del tinaco de 1,200 litros se reitera la «garantía de fabricación 10 años».</p>
+          <p>Aplica a problemas de fabricación, sujeta a evaluación, y únicamente al tinaco o cisterna: no cubre los accesorios. En las fichas del tinaco horizontal de 1,100 litros y del tinaco de 1,200 litros se reitera la «garantía de fabricación 10 años».</p>
         </div>
         <div class="panel-navy reveal" id="distribuidores">
           <p class="sec-kicker" style="color:#9ec4d1">Distribuidores</p>
           <h2>Precios a mayoristas</h2>
           <p>ROPLAIN vende de mayoreo y menudeo. Si eres ferretero, contratista o distribuidor, el catálogo invita a solicitar información o una cotización: «Quedamos a sus órdenes».</p>
           <p>Escríbenos por WhatsApp y menciona que te interesa compra de mayoreo. Te armamos la lista de modelos y capacidades.</p>
-          <a class="btn btn-light" href="https://wa.me/525521128404?text=Hola%2C%20me%20interesa%20una%20cotizaci%C3%B3n%20de%20mayoreo%20ROPLAIN." target="_blank" rel="noopener">Cotizar mayoreo por WhatsApp</a>
+          <a class="btn btn-light" href="https://wa.me/525575295902?text=Hola%2C%20me%20interesa%20una%20cotizaci%C3%B3n%20de%20mayoreo%20ROPLAIN." target="_blank" rel="noopener">Cotizar mayoreo por WhatsApp</a>
         </div>
       </div>
     </section>
@@ -537,7 +541,7 @@
         <div style="margin-top:1.4rem">
           <details open>
             <summary>¿Qué garantías tiene el producto?</summary>
-            <p>Diez años por problemas de fabricación, sujeto a evaluación. Aplica únicamente al tinaco, no a los accesorios, según el catálogo.</p>
+            <p>Diez años por problemas de fabricación, sujeto a evaluación. Aplica únicamente al tinaco o cisterna, no a los accesorios, según el catálogo.</p>
           </details>
           <details>
             <summary>¿Qué accesorios incluye un tinaco?</summary>
@@ -549,7 +553,7 @@
           </details>
           <details>
             <summary>¿Hay una cisterna de 1,200 litros?</summary>
-            <p>El índice de este catálogo vuelve a mencionar cisternas de 1,200 litros, pero no hay una ficha con medidas ni foto de ese modelo. Lo que sí está documentado es el tinaco de 1,200 litros (143 cm de alto, 110 cm de diámetro). Si te interesa una cisterna de esa capacidad, conviene confirmarla al cotizar.</p>
+            <p>Si necesitas una cisterna de 1,200 L, solo indica a tu vendedor que no lleve brida (salida de agua).</p>
           </details>
           <details>
             <summary>¿Las medidas de las cisternas grandes son exactas?</summary>
@@ -557,7 +561,7 @@
           </details>
           <details>
             <summary>¿Fabrican biodigestores u otros tanques?</summary>
-            <p>En este catálogo solo aparecen tinacos y cisternas. No hay biodigestores, tolvas ni agrotanques en las 17 páginas de este catálogo.</p>
+            <p>Sí se fabrican biodigestores, también tanques industriales para almacenar productos químicos, macetas y otros productos de polietileno.</p>
           </details>
         </div>
       </div>
@@ -572,21 +576,15 @@
             <dl>
               <dt>Dirección</dt>
               <dd>Calle Emilio Campa no. 15, Mz. 138, Col. Santa Martha Acatitla Norte, Iztapalapa, CDMX, C.P. 09140</dd>
-              <dt>Teléfono de oficina</dt>
-              <dd><a href="tel:+525515523160">55 1552 3160</a></dd>
               <dt>Celular</dt>
-              <dd><a href="tel:+525548893408">55 4889 3408</a></dd>
-              <dt>Teléfono de planta</dt>
               <dd><a href="tel:+525575295902">55 7529 5902</a></dd>
               <dt>Correo</dt>
-              <dd><a href="mailto:sdonjuanr@hotmail.com">sdonjuanr@hotmail.com</a></dd>
+              <dd><a href="mailto:roplainmex@gmail.com">roplainmex@gmail.com</a></dd>
               <dt>Horario</dt>
               <dd>Lunes a viernes, 9:00 a 18:00 · Sábado, 9:00 a 14:00 · Domingo cerrado</dd>
-              <dt>Facebook</dt>
-              <dd><a href="https://www.facebook.com/roplainmex" target="_blank" rel="noopener">facebook.com/roplainmex</a></dd>
             </dl>
             <p style="margin-top:1.2rem">
-              <a class="btn btn-wa" href="https://wa.me/525521128404?text=Hola%2C%20quiero%20informes%20de%20ROPLAIN." target="_blank" rel="noopener">Escribir por WhatsApp</a>
+              <a class="btn btn-wa" href="https://wa.me/525575295902?text=Hola%2C%20quiero%20informes%20de%20ROPLAIN." target="_blank" rel="noopener">Escribir por WhatsApp</a>
             </p>
           </div>
           <div>
@@ -626,7 +624,7 @@
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js" defer></script>
   <script>
-  const WA = "525521128404";
+  const WA = "525575295902";
   const waUrl = (text) => `https://wa.me/${WA}?text=${encodeURIComponent(text)}`;
 
   const PRODUCTS = [
@@ -882,15 +880,174 @@
       note: "Las dimensiones pueden variar de acuerdo al proceso de enfriamiento.",
       image: "img/products/cisterna-12000.jpg",
       extras: ["img/products/cisterna-12000-transporte.jpg", "img/products/tapa-hombros.jpg"]
+    },
+    {
+      id: "biodigestor-600",
+      name: "Biodigestor BTD 600 L",
+      catalogTitle: "BTD 600 Lts",
+      type: "biodigestor",
+      typeLabel: "Biodigestor",
+      capacity: 600,
+      service: "De 1 a 6 personas",
+      material: "Polietileno",
+      layers: "Servicio: de 1 a 6 personas",
+      dims: "Altura máxima con tapa 165 cm · Diámetro máximo con válvula 120 cm",
+      height: "165 cm (con tapa)",
+      diameter: "120 cm (con válvula)",
+      weight: "35 kg (vacío)",
+      accessories: "—",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/biodigestor-600.jpg",
+      extras: ["img/products/biodigestor-600-medidas.jpg"]
+    },
+    {
+      id: "biodigestor-1300",
+      name: "Biodigestor BTD 1,300 L",
+      catalogTitle: "BTD 1,300 Lts",
+      type: "biodigestor",
+      typeLabel: "Biodigestor",
+      capacity: 1300,
+      service: "De 5 a 10 personas",
+      material: "Polietileno",
+      layers: "Servicio: de 5 a 10 personas",
+      dims: "Altura máxima con tapa 190 cm · Diámetro máximo con válvula 140 cm",
+      height: "190 cm (con tapa)",
+      diameter: "140 cm (con válvula)",
+      weight: "40 kg (vacío)",
+      accessories: "—",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/biodigestor-1300.jpg",
+      extras: ["img/products/biodigestor-1300-medidas.jpg"]
+    },
+    {
+      id: "round-planter",
+      name: "Maceta Round Planter",
+      catalogTitle: "Round Planter",
+      type: "maceta",
+      typeLabel: "Maceta",
+      material: "Rotomoldeo en polietileno",
+      layers: "Rotomoldeo en polietileno",
+      colors: "Gris y azul, según disponibilidad.",
+      dims: "Diámetro 90 cm × Altura 70 cm",
+      height: "70 cm",
+      diameter: "90 cm",
+      accessories: "—",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/round-planter-gris.jpg",
+      extras: ["img/products/round-planter-azul.jpg"]
+    },
+    {
+      id: "maceta-jassli",
+      name: "Maceta Mod. JASSLI",
+      catalogTitle: "Mod. JASSLI",
+      type: "maceta",
+      typeLabel: "Maceta",
+      material: "Rotomoldeo con resina de polietileno",
+      layers: "Rotomoldeo con resina de polietileno",
+      colors: "Chocolate, blanco, terracota, beige, rojo y azul.",
+      dims: "52 × 52 × 30 cm",
+      height: "52 cm",
+      diameter: "52 × 52 cm",
+      accessories: "—",
+      note: "Fabricados en rotomoldeo con resina de polietileno. Precios especiales a mayoristas.",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/maceta-jassli.jpg"
+    },
+    {
+      id: "maceta-conic",
+      name: "Maceta Mod. CONIC",
+      catalogTitle: "Mod. CONIC",
+      type: "maceta",
+      typeLabel: "Maceta",
+      material: "Rotomoldeo con resina de polietileno",
+      layers: "Rotomoldeo con resina de polietileno",
+      colors: "Chocolate, blanco, terracota, beige, rojo y azul.",
+      dims: "80 × 60 × 40 cm",
+      height: "80 cm",
+      diameter: "60 × 40 cm",
+      accessories: "—",
+      note: "Fabricados en rotomoldeo con resina de polietileno. Precios especiales a mayoristas.",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/maceta-conic.jpg"
+    },
+    {
+      id: "maceta-rustk",
+      name: "Maceta Mod. RUSTK",
+      catalogTitle: "Mod. RUSTK",
+      type: "maceta",
+      typeLabel: "Maceta",
+      material: "Rotomoldeo con resina de polietileno",
+      layers: "Rotomoldeo con resina de polietileno",
+      colors: "Chocolate, blanco, terracota, beige, rojo y azul.",
+      dims: "60 × 45 × 40 cm",
+      height: "60 cm",
+      diameter: "45 × 40 cm",
+      accessories: "—",
+      note: "Fabricados en rotomoldeo con resina de polietileno. Precios especiales a mayoristas.",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/maceta-rustk.jpg"
+    },
+    {
+      id: "maceta-elva",
+      name: "Maceta Mod. ELVA",
+      catalogTitle: "Mod. ELVA",
+      type: "maceta",
+      typeLabel: "Maceta",
+      material: "Rotomoldeo con resina de polietileno",
+      layers: "Rotomoldeo con resina de polietileno",
+      colors: "Chocolate, blanco, terracota, beige, rojo y azul.",
+      dims: "50 × 50 × 33 cm",
+      height: "50 cm",
+      diameter: "50 × 33 cm",
+      accessories: "—",
+      note: "Fabricados en rotomoldeo con resina de polietileno. Precios especiales a mayoristas.",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/maceta-elva.jpg"
+    },
+    {
+      id: "maceta-colosus",
+      name: "Maceta Mod. COLOSUS",
+      catalogTitle: "Mod. COLOSUS",
+      type: "maceta",
+      typeLabel: "Maceta",
+      material: "Rotomoldeo con resina de polietileno",
+      layers: "Rotomoldeo con resina de polietileno",
+      colors: "Chocolate, blanco, terracota, beige, rojo y azul.",
+      dims: "90 × 80 × 55 cm",
+      height: "90 cm",
+      diameter: "80 × 55 cm",
+      accessories: "—",
+      note: "Fabricados en rotomoldeo con resina de polietileno. Precios especiales a mayoristas.",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/maceta-colosus.jpg"
+    },
+    {
+      id: "maceta-bugambilia",
+      name: "Maceta Mod. BUGAMBILIA",
+      catalogTitle: "Mod. BUGAMBILIA",
+      type: "maceta",
+      typeLabel: "Maceta",
+      material: "Rotomoldeo con resina de polietileno",
+      layers: "Rotomoldeo con resina de polietileno",
+      colors: "Chocolate, blanco, terracota, beige, rojo y azul.",
+      dims: "90 × 40 × 40 cm",
+      height: "40 cm",
+      diameter: "90 × 40 cm",
+      accessories: "—",
+      note: "Fabricados en rotomoldeo con resina de polietileno. Precios especiales a mayoristas.",
+      warrantyExtra: "Consulta las condiciones de garantía al cotizar.",
+      image: "img/products/maceta-bugambilia.jpg"
     }
   ];
 
   const TYPES = [
     { id: "all", label: "Todos" },
     { id: "tinaco", label: "Tinacos" },
-    { id: "cisterna", label: "Cisternas" }
+    { id: "cisterna", label: "Cisternas" },
+    { id: "biodigestor", label: "Biodigestores" },
+    { id: "maceta", label: "Macetas" }
   ];
-  const CAPS = [550, 750, 800, 1100, 1200, 2500, 3000, 5000, 6000, 10000, 12000];
+  const CAPS = [550, 600, 750, 800, 1100, 1200, 1300, 2500, 3000, 5000, 6000, 10000, 12000];
 
   let filterType = "all";
   let filterCap = "all";
@@ -959,24 +1116,28 @@
     document.getElementById("modal-title").textContent = p.name;
     document.getElementById("modal-spec").innerHTML =
       row("Nombre en el catálogo", p.catalogTitle) +
-      row("Capacidad", fmtL(p.capacity)) +
+      row("Capacidad", p.capacity ? fmtL(p.capacity) : "") +
+      row("Servicio", p.service) +
       row("Material", p.material) +
-      row("Capas", p.layers) +
+      row("Capas", p.type === "tinaco" || p.type === "cisterna" ? p.layers : "") +
       row("Colores", p.colors) +
       row("Dimensiones", p.dims) +
       row("Peso", p.weight) +
-      row("Incluye", p.accessories) +
-      row("Garantía", p.warrantyExtra || "Garantía de 10 años por problemas de fabricación, sujeta a evaluación. Aplica únicamente al tinaco, no a los accesorios.");
+      row("Incluye", p.accessories === "—" ? "" : p.accessories) +
+      row("Garantía", p.warrantyExtra || "Garantía de 10 años por problemas de fabricación, sujeta a evaluación. Aplica únicamente al tinaco o cisterna, no a los accesorios.");
     document.getElementById("modal-note").textContent = p.note || "";
     const wa = document.getElementById("modal-wa");
-    wa.href = waUrl(`Hola, quiero cotizar el ${p.name} ROPLAIN.`);
+    wa.href = waUrl(`Hola, quiero cotizar ${p.name} ROPLAIN.`);
     const photos = [p.image].concat(p.extras || []);
     const alts = {
       "img/products/accesorios.jpg": "Accesorios del catálogo: tapa de rosca, flotador y conexiones",
       "img/products/tapa-hombros.jpg": "Tapa con refuerzos, vista del catálogo",
       "img/products/cisterna-hombros-6000-lado.jpg": "Cisterna con hombros de 6,000 litros, vista de tres cuartos",
       "img/products/cisterna-10000-planta.jpg": "Cisterna de 10,000 litros en planta, con medidas de 273 por 224 cm",
-      "img/products/cisterna-12000-transporte.jpg": "Cisterna de 12,000 litros frente a la planta ROPLAIN"
+      "img/products/cisterna-12000-transporte.jpg": "Cisterna de 12,000 litros frente a la planta ROPLAIN",
+      "img/products/biodigestor-600-medidas.jpg": "Diagrama de altura y diámetro del biodigestor BTD 600 L",
+      "img/products/biodigestor-1300-medidas.jpg": "Diagrama de altura y diámetro del biodigestor BTD 1,300 L",
+      "img/products/round-planter-azul.jpg": "Maceta Round Planter ROPLAIN en color azul, con una palmera"
     };
     document.getElementById("modal-photos").innerHTML = photos.map((src,i) =>
       `<img src="${src}" alt="${i===0 ? p.name + " ROPLAIN" : (alts[src]||p.name)}">`
@@ -996,10 +1157,10 @@
     document.getElementById("cmp-body").innerHTML = PRODUCTS.map(p => `
       <tr>
         <td><button type="button" class="linkish" data-open="${p.id}">${p.name}</button></td>
-        <td>${fmtL(p.capacity)}</td>
-        <td>${p.height}</td>
-        <td>${p.diameter}</td>
-        <td>${p.weight}</td>
+        <td>${p.capacity ? fmtL(p.capacity) : "—"}</td>
+        <td>${p.height || "—"}</td>
+        <td>${p.diameter || "—"}</td>
+        <td>${p.weight || "—"}</td>
         <td>${p.layers}</td>
         <td>${p.accessories}</td>
       </tr>`).join("");
@@ -1014,7 +1175,8 @@
     document.getElementById("calc-copy").textContent =
       `${people} persona${people===1?"":"s"} × 150 L/día × ${days} día${days===1?"":"s"} de reserva. Es una estimación de referencia, no una ficha de ROPLAIN.`;
     const byType = (type) => PRODUCTS.filter(p => p.type === type);
-    let pool = PRODUCTS.slice();
+    const TANKS = PRODUCTS.filter(p => p.type === "tinaco" || p.type === "cisterna");
+    let pool = TANKS.slice();
     if (use === "tinaco") pool = byType("tinaco");
     if (use === "cisterna") pool = byType("cisterna");
     const covering = pool.filter(p => p.capacity >= need).sort((a,b) => a.capacity - b.capacity || a.name.localeCompare(b.name));
@@ -1022,7 +1184,7 @@
     let recs = covering.slice(0, 3);
     let fallbackNote = "";
     if (!recs.length) {
-      const alt = PRODUCTS.filter(p => p.capacity >= need).sort((a,b) => a.capacity - b.capacity);
+      const alt = TANKS.filter(p => p.capacity >= need).sort((a,b) => a.capacity - b.capacity);
       if (alt.length) {
         recs = alt.slice(0, 3);
         fallbackNote = use === "tinaco"
@@ -1034,7 +1196,7 @@
     }
     const box = document.getElementById("calc-recs");
     if (!recs.length) {
-      const largest = PRODUCTS.slice().sort((a,b)=>b.capacity-a.capacity)[0];
+      const largest = TANKS.slice().sort((a,b)=>b.capacity-a.capacity)[0];
       box.innerHTML = `<li><div>El volumen estimado supera el modelo más grande del catálogo (${largest.name}). Se pueden cotizar dos o más unidades, o una combinación de tinaco y cisterna.</div><a class="btn btn-wa" href="${waUrl("Hola, quiero cotizar una reserva de agua de "+need.toLocaleString("es-MX")+" litros con ROPLAIN.")}" target="_blank" rel="noopener">Cotizar</a></li>`;
     } else {
       if (fallbackNote) {
@@ -1045,7 +1207,7 @@
         <div><strong>${p.name}</strong><br><span style="color:#5A5863">${p.typeLabel} · ${p.dims}</span>${i===0?"<br><span style=\"color:#156B45;font-weight:600\">El más cercano que cubre el volumen</span>":""}</div>
         <div style="display:flex;gap:.4rem;flex-wrap:wrap">
           <button type="button" class="btn btn-ghost" data-open="${p.id}">Ver ficha</button>
-          <a class="btn btn-wa" href="${waUrl("Hola, quiero cotizar el "+p.name+" ROPLAIN.")}" target="_blank" rel="noopener">Cotizar</a>
+          <a class="btn btn-wa" href="${waUrl("Hola, quiero cotizar "+p.name+" ROPLAIN.")}" target="_blank" rel="noopener">Cotizar</a>
         </div>
       </li>`).join("");
     }
